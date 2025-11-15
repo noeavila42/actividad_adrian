@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sopa de Letras: Lenguaje Ensamblador con Preguntas</title>
+    <style>
+        body { font-family: Arial, sans-serif; display: flex; justify-content: center; align-items: flex-start; margin: 20px; }
+        .container { display: flex; width: 100%; max-width: 1200px; }
+        .questions { flex: 1; padding-right: 20px; }
+        .questions h2 { text-align: left; }
+        .questions ul { list-style-type: none; padding: 0; }
+        .questions li { margin: 10px 0; padding: 10px; border: 1px solid #ccc; background-color: #f9f9f9; }
+        .grid { flex: 2; }
+        table { border-collapse: collapse; margin: 0 auto; }
+        td { width: 25px; height: 25px; text-align: center; border: 1px solid #000; font-weight: bold; font-size: 12px; cursor: pointer; }
+        .found { background-color: yellow; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="questions">
+            <h2>Preguntas</h2>
+            <ul>
+                <li>¿Qué es un programa que traduce código ensamblador a máquina?</li>
+                <li>¿Qué tipo de lenguaje es el ensamblador en comparación con lenguajes de alto nivel?</li>
+                <li>¿Qué representa cada código mnemotécnico en ensamblador?</li>
+                <li>¿Qué componente del procesador ejecuta las instrucciones?</li>
+                <li>¿Qué arquitectura usa instrucciones complejas como x86?</li>
+                <li>¿Qué arquitectura es eficiente en energía, como ARM?</li>
+                <li>¿Qué son pequeñas áreas de almacenamiento rápido en el procesador?</li>
+                <li>¿Qué identificadores simbólicos se usan para direcciones en ensamblador?</li>
+                <li>¿Qué instrucciones especiales no ejecuta la CPU, como ORG?</li>
+                <li>¿Qué fase del compilador transforma código intermedio en objeto?</li>
+                <li>¿Qué ofrece el ensamblador para manipular hardware directamente?</li>
+                <li>¿Qué desventaja hace que el código no sea portable?</li>
+                <li>¿Qué ventaja permite velocidad superior en secciones sensibles?</li>
+                <li>¿Qué recurso del sistema controla directamente el ensamblador?</li>
+                <li>¿Qué programa traduce lenguajes de alto nivel a máquina?</li>
+            </ul>
+        </div>
+        <div class="grid">
+            <h2>Sopa de Letras</h2>
+            <table id="wordSearch">
+                <tr>
+                    <td>E</td><td>N</td><td>S</td><td>A</td><td>M</td><td>B</td><td>L</td><td>A</td><td>D</td><td>O</td><td>R</td><td>Z</td><td>Q</td><td>W</td><td>E</td><td>R</td><td>T</td><td>Y</td><td>U</td><td>I</td>
+                </tr>
+                <tr>
+                    <td>B</td><td>A</td><td>J</td><td>O</td><td>I</td><td>N</td><td>S</td><td>T</td><td>R</td><td>U</td><td>C</td><td>C</td><td>I</td><td>O</td><td>N</td><td>P</td><td>L</td><td>K</td><td>J</td><td>H</td>
+                </tr>
+                <tr>
+                    <td>C</td><td>P</td><td>U</td><td>C</td><td>I</td><td>S</td><td>C</td><td>R</td><td>I</td><td>S</td><td>C</td><td>V</td><td>B</td><td>N</td><td>M</td><td>A</td><td>S</td><td>D</td><td>F</td><td>G</td>
+                </tr>
+                <tr>
+                    <td>R</td><td>E</td><td>G</td><td>I</td><td>S</td><td>T</td><td>R</td><td>O</td><td>S</td><td>E</td><td>T</td><td>I</td><td>Q</td><td>U</td><td>E</td><td>T</td><td>A</td><td>S</td><td>D</td><td>I</td>
+                </tr>
+                <tr>
+                    <td>R</td><td>E</td><td>C</td><td>T</td><td>I</td><td>V</td><td>A</td><td>S</td><td>G</td><td>E</td><td>N</td><td>E</td><td>R</td><td>A</td><td>C</td><td>I</td><td>O</td><td>N</td><td>C</td><td>O</td>
+                </tr>
+                <tr>
+                    <td>N</td><td>T</td><td>R</td><td>O</td><td>L</td><td>N</td><td>O</td><td>P</td><td>O</td><td>R</td><td>T</td><td>A</td><td>B</td><td>I</td><td>L</td><td>I</td><td>D</td><td>A</td><td>D</td><td>E</td>
+                </tr>
+                <tr>
+                    <td>F</td><td>I</td><td>C</td><td>I</td><td>E</td><td>N</td><td>C</td><td>I</td><td>A</td><td>H</td><td>A</td><td>R</td><td>D</td><td>W</td><td>A</td><td>R</td><td>E</td><td>C</td><td>O</td><td>M</td>
+                </tr>
+                <tr>
+                    <td>P</td><td>I</td><td>L</td><td>A</td><td>D</td><td>O</td><td>R</td><td>X</td><td>Y</td><td>Z</td><td>Q</td><td>W</td><td>E</td><td>R</td><td>T</td><td>Y</td><td>U</td><td>I</td><td>O</td><td>P</td>
+                </tr>
+                <tr>
+                    <td>A</td><td>S</td><td>D</td><td>F</td><td>G</td><td>H</td><td>J</td><td>K</td><td>L</td><td>Z</td><td>X</td><td>C</td><td>V</td><td>B</td><td>N</td><td>M</td><td>Q</td><td>W</td><td>E</td><td>R</td>
+                </tr>
+                <tr>
+                    <td>T</td><td>Y</td><td>U</td><td>I</td><td>O</td><td>P</td><td>A</td><td>S</td><td>D</td><td>F</td><td>G</td><td>H</td><td>J</td><td>K</td><td>L</td><td>Z</td><td>X</td><td>C</td><td>V</td><td>B</td>
+                </tr>
+                <tr>
+                    <td>N</td><td>M</td><td>Q</td><td>W</td><td>E</td><td>R</td><td>T</td><td>Y</td><td>U</td><td>I</td><td>O</td><td>P</td><td>A</td><td>S</td><td>D</td><td>F</td><td>G</td><td>H</td><td>J</td><td>K</td>
+                </tr>
+                <tr>
+                    <td>L</td><td>Z</td><td>X</td><td>C</td><td>V</td><td>B</td><td>N</td><td>M</td><td>Q</td><td>W</td><td>E</td><td>R</td><td>T</td><td>Y</td><td>U</td><td>I</td><td>O</td><td>P</td><td>A</td><td>S</td>
+                </tr>
+                <tr>
+                    <td>D</td><td>F</td><td>G</td><td>H</td><td>J</td><td>K</td><td>L</td><td>Z</td><td>X</td><td>C</td><td>V</td><td>B</td><td>N</td><td>M</td><td>Q</td><td>W</td><td>E</td><td>R</td><td>T</td><td>Y</td>
+                </tr>
+                <tr>
+                    <td>U</td><td>I</td><td>O</td><td>P</td><td>A</td><td>S</td><td>D</td><td>F</td><td>G</td><td>H</td><td>J</td><td>K</td><td>L</td><td>Z</td><td>X</td><td>C</td><td>V</td><td>B</td><td>N</td><td>M</td>
+                </tr>
+                <tr>
+                    <td>Q</td><td>W</td><td>E</td><td>R</td><td>T</td><td>Y</td><td>U</td><td>I</td><td>O</td><td>P</td><td>A</td><td>S</td><td>D</td><td>F</td><td>G</td><td>H</td><td>J</td><td>K</td><td>L</td><td>Z</td>
+                </tr>
+                <tr>
+                    <td>X</td><td>C</td><td>V</td><td>B</td><td>N</td><td>M</td><td>Q</td><td>W</td><td>E</td><td>R</td><td>T</td><td>Y</td><td>U</td><td>I</td><td>O</td><td>P</td><td>A</td><td>S</td><td>D</td><td>F</td>
+                </tr>
+                <tr>
+                    <td>G</td><td>H</td><td>J</td><td>K</td><td>L</td><td>Z</td><td>X</td><td>C</td><td>V</td><td>B</td><td>N</td><td>M</td><td>Q</td><td>W</td><td>E</td><td>R</td><td>T</td><td>Y</td><td>U</td><td>I</td>
+                </tr>
+                <tr>
+                    <td>O</td><td>P</td><td>A</td><td>S</td><td>D</td><td>F</td><td>G</td><td>H</td><td>J</td><td>K</td><td>L</td><td>Z</td><td>X</td><td>C</td><td>V</td><td>B</td><td>N</td><td>M</td><td>Q</td><td>W</td>
+                </tr>
+                <tr>
+                    <td>E</td><td>R</td><td>T</td><td>Y</td><td>U</td><td>I</td><td>O</td><td>P</td><td>A</td><td>S</td><td>D</td><td>F</td><td>G</td><td>H</td><td>J</td><td>K</td><td>L</td><td>Z</td><td>X</td><td>C</td>
+                </tr>
+                <tr>
+                    <td>V</td><td>B</td><td>N</td><td>M</td><td>Q</td><td>W</td><td>E</td><td>R</td><td>T</td><td>Y</td><td>U</td><td>I</td><td>O</td><td>P</td><td>A</td><td>S</td><td>D</td><td>F</td><td>G</td><td>H</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+    <script>
+        const cells = document.querySelectorAll('#wordSearch td');
+        cells.forEach(cell => {
+            cell.addEventListener('click', () => {
+                cell.classList.toggle('found');
+            });
+        });
+    </script>
+</body>
+</html>
